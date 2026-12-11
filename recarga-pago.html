@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revisa tu recarga | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="recharge-payment">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="mis-tarjetas.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="mis-tarjetas.html" class="active">Tarjetas</a></li>
+          <li><a href="historial.html" class="">Movimientos</a></li>
+          <li><a href="mi-cuenta.html" class="">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow-container">
+      <div class="page-header">
+        <div class="eyebrow">Recarga · Paso 2 de 2</div>
+        <h1>Revisa tu recarga</h1>
+        <p class="muted">Confirma la tarjeta, el monto y cómo pagarás.</p>
+      </div>
+
+      <section class="card">
+        <div class="receipt-box mb-lg">
+          <div class="receipt-row"><strong id="rp-card">Mi tarjeta · •••• 4821</strong><span id="rp-bal">Saldo actual: S/ 12.50</span></div>
+          <div class="receipt-row"><span>Monto de recarga</span><strong id="rp-amt">S/ 25.00</strong></div>
+          <div class="receipt-row"><strong>Total a pagar</strong><strong id="rp-total" class="text-lg">S/ 25.00</strong></div>
+        </div>
+
+        <h3 class="mb-sm">Elige cómo pagar</h3>
+        <div id="pay-method-group">
+          <label class="option-row selected">
+            <span><input type="radio" name="payMethod" value="Yape" checked> <strong>Yape</strong></span>
+            <span class="pay-tag pay-yape">YAPE</span>
+          </label>
+          <label class="option-row">
+            <span><input type="radio" name="payMethod" value="Plin"> <strong>Plin</strong></span>
+            <span class="pay-tag pay-plin">PLIN</span>
+          </label>
+          <label class="option-row">
+            <span><input type="radio" name="payMethod" value="Tarjeta bancaria"> <strong>Tarjeta bancaria</strong> · Débito guardado •••• 1048</span>
+            <span class="pay-tag pay-card">VISA / MC</span>
+          </label>
+        </div>
+
+        <div class="btn-stack mt-md">
+          <button id="btn-go-gateway" type="button" class="btn btn-primary btn-block">Pagar S/ 25.00</button>
+          <a href="recarga-monto.html" class="btn btn-outline btn-block">Volver y editar monto</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/recharge.js"></script>
+</body>
+</html>

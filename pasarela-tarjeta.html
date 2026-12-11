@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta bancaria | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="gateway-card">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="mis-tarjetas.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="mis-tarjetas.html" class="active">Tarjetas</a></li>
+          <li><a href="historial.html" class="">Movimientos</a></li>
+          <li><a href="mi-cuenta.html" class="">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow-container">
+      <div class="page-header">
+        <div class="eyebrow">Pasarela segura</div>
+        <h1>Tarjeta bancaria</h1>
+        <p class="muted">Ingresa tus datos en la pasarela segura.</p>
+      </div>
+
+      <section class="card">
+        <div class="alert alert-info flex-between">
+          <strong id="pt-card-label">Mi tarjeta · •••• 4821</strong>
+          <strong id="pt-total" class="text-lg">Total: S/ 25.00</strong>
+        </div>
+
+        <form id="bank-pay-form">
+          <div class="form-group">
+            <label for="bk-num">Número de tarjeta bancaria</label>
+            <input id="bk-num" type="text" class="form-control" value="4557 •••• •••• 1048" required>
+          </div>
+          <div class="form-group">
+            <label for="bk-name">Nombre del titular</label>
+            <input id="bk-name" type="text" class="form-control" placeholder="Como aparece en tu tarjeta" value="Andrea Torres" required>
+          </div>
+          <div class="grid-2 gap-sm">
+            <div class="form-group">
+              <label for="bk-exp">Vencimiento</label>
+              <input id="bk-exp" type="text" class="form-control" placeholder="MM / AA" value="08 / 29" required>
+            </div>
+            <div class="form-group">
+              <label for="bk-cvv">CVV</label>
+              <input id="bk-cvv" type="password" maxlength="4" class="form-control" placeholder="•••" value="123" required>
+            </div>
+          </div>
+
+          <p class="helper-text mb-lg">Estos datos se ingresan y procesan dentro de la pasarela de pago segura.</p>
+
+          <div class="btn-stack">
+            <button id="btn-pay-bank" type="submit" class="btn btn-primary btn-block">Pagar S/ 25.00</button>
+            <a href="recarga-pago.html" class="btn btn-outline btn-block">Volver y cambiar método</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/recharge.js"></script>
+</body>
+</html>

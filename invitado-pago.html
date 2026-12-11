@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monto y pago | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="guest-payment">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="">Iniciar sesión</a></li>
+          <li><a href="consultar-saldo.html" class="">Consultar saldo</a></li>
+          <li><a href="invitado-datos.html" class="active">Recarga rápida</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow-container">
+      <div class="page-header">
+        <div class="eyebrow">Paso 2 de 3 · Pago</div>
+        <h1>Monto y pago</h1>
+        <p class="muted">Elige cuánto recargar y cómo pagar.</p>
+      </div>
+
+      <div class="stepper">
+        <div class="step done">✓ 1 Datos</div>
+        <div class="step active">2 Pago</div>
+        <div class="step">3 Resultado</div>
+      </div>
+
+      <section class="card">
+        <div class="alert alert-info">
+          <strong id="inv2-card">Tarjeta · •••• 4821</strong>
+          <div class="muted" id="inv2-email">Comprobante: andrea@correo.com</div>
+        </div>
+
+        <label class="form-label">Elige un monto</label>
+        <div class="amount-grid">
+          <button type="button" class="amount-btn" data-amt="5">S/ 5</button>
+          <button type="button" class="amount-btn" data-amt="10">S/ 10</button>
+          <button type="button" class="amount-btn" data-amt="20">S/ 20</button>
+          <button type="button" class="amount-btn" data-amt="50">S/ 50</button>
+        </div>
+
+        <div class="form-group">
+          <label for="inv2-amount">Otro monto en soles</label>
+          <input id="inv2-amount" type="number" min="1" max="500" step="0.50" class="form-control" value="25.00">
+        </div>
+
+        <div class="alert alert-info flex-between">
+          <span>Saldo después de recargar</span>
+          <strong id="inv2-projected" class="text-lg">S/ 37.50</strong>
+        </div>
+
+        <h3 class="mb-sm">Método de pago</h3>
+        <div id="guest-method-group">
+          <label class="option-row selected">
+            <span><input type="radio" name="invMethod" value="Yape" checked> <strong>Yape</strong></span>
+            <span class="pay-tag pay-yape">YAPE</span>
+          </label>
+          <label class="option-row">
+            <span><input type="radio" name="invMethod" value="Plin"> <strong>Plin</strong></span>
+            <span class="pay-tag pay-plin">PLIN</span>
+          </label>
+          <label class="option-row">
+            <span><input type="radio" name="invMethod" value="Tarjeta bancaria"> <strong>Tarjeta bancaria</strong></span>
+            <span class="pay-tag pay-card">VISA / MC</span>
+          </label>
+        </div>
+
+        <div class="btn-stack mt-md">
+          <button id="btn-inv-pay" type="button" class="btn btn-primary btn-block">Pagar S/ 25.00</button>
+          <a href="invitado-datos.html" class="btn btn-outline btn-block">Volver y editar datos</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/guest.js"></script>
+</body>
+</html>

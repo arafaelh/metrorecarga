@@ -1,0 +1,309 @@
+/* =========================================================
+   Componentes específicos de flujos (Hero, Recarga, Stepper, Comprobante)
+   ========================================================= */
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 1.8rem;
+  align-items: center;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  padding: 1.8rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1.65rem;
+}
+
+.hero-visual img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.hero-title {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  margin-bottom: 0.65rem;
+}
+
+.hero-actions {
+  max-width: 360px;
+}
+
+/* Split layout de acceso en escritorio (>= 860px): 55% informativo / 45% formulario */
+body[data-page="login"] main {
+  padding-top: 1.35rem;
+  padding-bottom: 2rem;
+}
+
+.login-split {
+  display: grid;
+  grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.login-info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-info-panel .hero-title {
+  font-size: clamp(1.55rem, 2.35vw, 2.05rem);
+  margin-bottom: 0.45rem;
+}
+
+.login-hero-visual {
+  background: var(--navy);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.login-hero-visual img {
+  width: 100%;
+  height: auto;
+  max-height: 225px;
+  object-fit: contain;
+  display: block;
+}
+
+.login-public-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.login-form-panel {
+  width: 100%;
+}
+
+/* Ilustraciones en tarjetas y QR */
+.card-illustration {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin-bottom: 1.1rem;
+}
+
+.card-illustration-sm {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  border-radius: var(--radius);
+  margin-bottom: 1.15rem;
+}
+
+.qr-img {
+  width: 105px;
+  height: 105px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+}
+
+.qr-steps {
+  padding-left: 1.15rem;
+  margin-top: 0.35rem;
+  font-size: 0.88rem;
+}
+
+.option-radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.option-radio-label > div {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Montos sugeridos y etiquetas de pago */
+.amount-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.amount-btn {
+  padding: 0.78rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.amount-btn.selected,
+.amount-btn:hover {
+  background: var(--yellow);
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.pay-tag {
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  color: var(--on-dark);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.pay-yape {
+  background: var(--yape);
+}
+
+.pay-plin {
+  background: var(--plin);
+}
+
+.pay-card {
+  background: var(--navy);
+  border: 1px solid var(--yellow);
+}
+
+/* Stepper */
+.stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.7rem;
+  margin-bottom: 1.4rem;
+}
+
+.step {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 0.7rem 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.step.active {
+  background: var(--yellow);
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.step.done {
+  background: var(--success-bg);
+  color: var(--success);
+  border-color: var(--success);
+}
+
+/* Comprobante */
+.receipt-box {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+  background: var(--surface-alt);
+}
+
+.receipt-amount {
+  font-size: clamp(1.65rem, 5.5vw, 2.1rem);
+  font-weight: 800;
+  margin: 0.25rem 0 0.9rem;
+  line-height: 1.15;
+}
+
+.receipt-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  padding: 0.48rem 0;
+  border-bottom: 1px solid var(--border);
+  gap: 0.35rem 1rem;
+}
+
+.receipt-row strong {
+  text-align: right;
+  margin-left: auto;
+  overflow-wrap: anywhere;
+}
+
+.receipt-row:last-child {
+  border-bottom: none;
+}
+
+/* Carrusel horizontal con scroll-snap para Tarjetas guardadas */
+.cards-carousel {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.15rem 0.1rem 0.55rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.cards-carousel:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.cards-carousel .card-slide {
+  flex: 0 0 84%;
+  min-width: 235px;
+  max-width: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  margin-bottom: 0;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+
+.carousel-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: 1.5px solid var(--navy);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.18s ease, background 0.18s ease;
+}
+
+.carousel-dot.active {
+  width: 22px;
+  background: var(--navy);
+}
+
+.carousel-nav {
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+/* Estado breve de actualización en detalle de tarjeta */
+.balance-box.is-refreshing .balance-amount {
+  opacity: 0.65;
+  transition: opacity 0.18s ease;
+}

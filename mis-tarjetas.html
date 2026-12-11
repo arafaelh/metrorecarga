@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis tarjetas | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="dashboard">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="mis-tarjetas.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="mis-tarjetas.html" class="active">Tarjetas</a></li>
+          <li><a href="historial.html" class="">Movimientos</a></li>
+          <li><a href="mi-cuenta.html" class="">Mi cuenta</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="eyebrow">Inicio · Línea 2</div>
+      <h1>Mis tarjetas</h1>
+      <p class="muted" id="greeting">Hola, Andrea. Prepara tu próximo viaje.</p>
+    </div>
+
+    <div class="grid-2">
+      <!-- Tarjeta principal seleccionada -->
+      <section class="card">
+        <div class="selector-pill">
+          <span id="active-pill-label">Mi tarjeta · •••• 4821</span>
+          <a href="selector-familiar.html" class="link-underline text-md">Cambiar</a>
+        </div>
+
+        <div class="balance-box mb-lg">
+          <div class="kicker-light opacity-soft">LÍNEA 2 · TARJETA PRINCIPAL</div>
+          <div class="text-md mt-sm opacity-soft">Saldo disponible</div>
+          <div class="balance-amount" id="main-balance">S/ 12.50</div>
+          <div class="text-sm opacity-soft">Actualizado: <span id="main-updated">—</span></div>
+        </div>
+
+        <div class="btn-stack">
+          <a href="recarga-monto.html" class="btn btn-primary btn-block">Recargar esta tarjeta</a>
+          <a href="detalle-tarjeta.html" class="btn btn-outline btn-block">Ver detalle y tarifa de mi tarjeta</a>
+        </div>
+      </section>
+
+      <!-- Tarjetas guardadas · X de 5 -->
+      <section class="card">
+        <div class="card-header">
+          <div>
+            <h2>Tarjetas guardadas</h2>
+            <p class="muted" id="cards-counter">4 de 5 tarjetas vinculadas</p>
+          </div>
+          <a href="selector-familiar.html" class="badge badge-navy">Selector rápido</a>
+        </div>
+
+        <div id="other-cards-list" class="cards-carousel" role="listbox" aria-label="Tarjetas guardadas" tabindex="0"></div>
+        <div class="carousel-meta">
+          <div id="cards-carousel-dots" class="carousel-dots" aria-label="Indicadores de tarjetas"></div>
+          <div class="carousel-nav">
+            <button id="btn-carousel-prev" type="button" class="btn btn-outline btn-sm" aria-label="Tarjeta anterior">‹</button>
+            <button id="btn-carousel-next" type="button" class="btn btn-outline btn-sm" aria-label="Tarjeta siguiente">›</button>
+          </div>
+        </div>
+        <p class="helper-text">Desliza horizontalmente o toca una tarjeta para alternar rápidamente.</p>
+
+        <div class="mt-md">
+          <a id="btn-add-card" href="agregar-tarjeta.html" class="btn btn-accent btn-block">+ Agregar tarjeta</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/cards.js"></script>
+</body>
+</html>

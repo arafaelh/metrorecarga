@@ -1,0 +1,17 @@
+/* =========================================================
+   MetroRecarga - Línea 2 del Metro de Lima y Callao
+   Sistema de Diseño Responsive + Accesibilidad (Alto Contraste)
+   Punto de entrada modular (respeta el orden exacto de cascada)
+   ========================================================= */
+
+@import url('./base/tokens.css');
+@import url('./base/reset.css');
+@import url('./layout/shell.css');
+@import url('./components/buttons.css');
+@import url('./components/forms.css');
+@import url('./components/cards.css');
+@import url('./components/feedback.css');
+@import url('./components/flows.css');
+@import url('./layout/grid.css');
+@import url('./themes/accessibility.css');
+@import url('./themes/responsive.css');

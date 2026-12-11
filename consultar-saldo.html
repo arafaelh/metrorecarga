@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultar saldo | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="balance-lookup">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="">Iniciar sesión</a></li>
+          <li><a href="consultar-saldo.html" class="active">Consultar saldo</a></li>
+          <li><a href="invitado-datos.html" class="">Recarga rápida</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow-container">
+      <div class="page-header">
+        <div class="eyebrow">Consulta sin registro</div>
+        <h1>Consultar saldo</h1>
+        <p class="muted">Ingresa el código único de tu tarjeta.</p>
+      </div>
+
+      <section class="card">
+        <div class="alert alert-info">
+          <strong>Tu saldo antes de viajar</strong>
+          <div class="muted text-sm">No necesitas iniciar sesión ni vincular la tarjeta.</div>
+        </div>
+
+        <img src="assets/img/tarjeta-linea2.svg" alt="Tarjeta física de la Línea 2" class="card-illustration-sm">
+
+        <form id="lookup-form">
+          <div class="form-group">
+            <label for="lookup-code">Código único de la tarjeta</label>
+            <input id="lookup-code" type="text" inputmode="numeric" maxlength="12" class="form-control" placeholder="Ingresa los dígitos de tu tarjeta" value="000000004821" required>
+            <p class="helper-text">Encuentra el código impreso en tu tarjeta física. Solo se aceptan dígitos.</p>
+          </div>
+
+          <div id="lookup-loading" class="alert alert-info hidden">Buscando saldo...</div>
+
+          <div class="btn-stack">
+            <button type="submit" class="btn btn-primary btn-block">Consultar saldo</button>
+            <a href="index.html" class="btn btn-outline btn-block">Iniciar sesión para elegir una tarjeta</a>
+            <a href="index.html" class="btn btn-outline btn-block">Volver al inicio</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/balance.js"></script>
+</body>
+</html>

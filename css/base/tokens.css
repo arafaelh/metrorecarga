@@ -1,0 +1,32 @@
+/* =========================================================
+   Tokens de diseño - MetroRecarga (Línea 2 Metro de Lima)
+   ========================================================= */
+
+:root {
+  --navy: #0B1F3A;
+  --navy-light: #163661;
+  --yellow: #F5B800;
+  --yellow-hover: #DDA400;
+  --bg: #F4F6FA;
+  --surface: #FFFFFF;
+  --surface-alt: #EEF2F7;
+  --text: #111827;
+  --text-muted: #4B5563;
+  --border: #D8E0EC;
+  --on-dark: #FFFFFF;
+  --on-dark-muted: #E2E8F0;
+  --footer-text: #CBD5E1;
+  --success: #0B7A43;
+  --success-bg: #E6F7EE;
+  --danger: #C5221F;
+  --danger-bg: #FDECEC;
+  --warning: #B45309;
+  --warning-bg: #FEF3C7;
+  --yape: #742284;
+  --plin: #007F72;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 8px 24px rgba(11, 31, 58, 0.08);
+  --font-base: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --base-size: 16px;
+}

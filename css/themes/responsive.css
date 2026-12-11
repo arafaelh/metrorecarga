@@ -1,0 +1,97 @@
+/* =========================================================
+   Media queries Responsive y estilos de impresión
+   ========================================================= */
+
+@media (max-width: 859px) {
+  .hero,
+  .login-split,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .login-public-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .login-hero-visual img {
+    max-height: 195px;
+  }
+
+  .stepper {
+    gap: 0.45rem;
+  }
+
+  .step {
+    padding: 0.55rem 0.5rem;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .nav-toggle {
+    display: inline-block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 2px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .amount-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .card {
+    padding: 1.15rem;
+  }
+
+  .receipt-box {
+    padding: 1.1rem;
+  }
+
+  .toast {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    max-width: none;
+  }
+
+  html.large-text .stepper {
+    grid-template-columns: 1fr;
+  }
+
+  html.large-text .step {
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+@media print {
+  .a11y-bar,
+  .site-header,
+  .site-footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF;
+    color: #000000;
+  }
+}

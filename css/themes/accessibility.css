@@ -1,0 +1,236 @@
+/* =========================================================
+   Tema de Accesibilidad - HU09 (Preferencias de lectura)
+   Texto ampliado + Modo Alto Contraste WCAG AA / 21:1 (Blanco y Negro)
+   ========================================================= */
+
+/* Texto ampliado */
+html.large-text {
+  --base-size: 19px;
+}
+
+html.large-text .btn {
+  padding: 0.95rem 1.45rem;
+  min-height: 52px;
+}
+
+html.large-text .form-control {
+  min-height: 52px;
+}
+
+html.large-text .option-row {
+  min-height: 56px;
+}
+
+html.large-text .btn-a11y-trigger {
+  padding: 0.5rem 1.05rem;
+}
+
+html.large-text .login-public-actions {
+  grid-template-columns: 1fr;
+}
+
+/* Modo Alto Contraste 21:1 (#FFFFFF sobre #000000 y #000000 sobre #FFFFFF) */
+html.high-contrast {
+  --navy: #000000;
+  --navy-light: #000000;
+  --yellow: #FFFFFF;
+  --yellow-hover: #FFFFFF;
+  --bg: #000000;
+  --surface: #000000;
+  --surface-alt: #000000;
+  --text: #FFFFFF;
+  --text-muted: #FFFFFF;
+  --border: #FFFFFF;
+  --on-dark: #FFFFFF;
+  --on-dark-muted: #FFFFFF;
+  --footer-text: #FFFFFF;
+  --success: #FFFFFF;
+  --success-bg: #000000;
+  --danger: #FFFFFF;
+  --danger-bg: #000000;
+  --warning: #FFFFFF;
+  --warning-bg: #000000;
+  --yape: #000000;
+  --plin: #000000;
+  --shadow: none;
+}
+
+/* Tipografía y encabezados */
+html.high-contrast .brand,
+html.high-contrast .page-header h1,
+html.high-contrast h1,
+html.high-contrast h2,
+html.high-contrast h3,
+html.high-contrast .eyebrow,
+html.high-contrast .muted,
+html.high-contrast .a11y-badge,
+html.high-contrast .site-footer {
+  color: #FFFFFF;
+}
+
+/* Eliminar atenuaciones por opacidad para preservar ratio 21:1 */
+html.high-contrast .opacity-soft {
+  opacity: 1;
+}
+
+/* Barra superior y navegación (anula transparencia para garantizar contraste 21:1) */
+html.high-contrast .site-header {
+  background: #000000;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-bottom: 2px solid #FFFFFF;
+}
+
+html.high-contrast .modal-backdrop {
+  background: #000000;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html.high-contrast .modal-card {
+  background: #000000;
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+}
+
+html.high-contrast .login-hero-visual {
+  background: #000000;
+  border: 2px solid #FFFFFF;
+}
+
+html.high-contrast .btn-a11y-trigger {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .btn-a11y-trigger:hover,
+html.high-contrast .btn-a11y-trigger.active,
+html.high-contrast .nav-links a:hover,
+html.high-contrast .nav-links a.active {
+  background: #FFFFFF;
+  color: #000000;
+}
+
+html.high-contrast .nav-links a {
+  color: #FFFFFF;
+}
+
+/* Contenedores, tarjetas y saldo */
+html.high-contrast .balance-box {
+  background: #000000;
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF;
+}
+
+html.high-contrast .balance-amount {
+  color: #FFFFFF;
+}
+
+/* Botones */
+html.high-contrast .btn-primary,
+html.high-contrast .btn-accent {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .btn-primary:hover,
+html.high-contrast .btn-accent:hover {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .btn-outline,
+html.high-contrast .btn-danger {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .btn-outline:hover,
+html.high-contrast .btn-danger:hover {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+/* Controles de formulario y foco visible */
+html.high-contrast .form-control {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .form-control:focus,
+html.high-contrast .btn:focus-visible,
+html.high-contrast a:focus-visible,
+html.high-contrast button:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* Filas seleccionables, montos y medios de pago */
+html.high-contrast .option-row.selected {
+  border-color: #FFFFFF;
+  outline: 2px solid #FFFFFF;
+  outline-offset: -4px;
+}
+
+html.high-contrast .amount-btn.selected,
+html.high-contrast .amount-btn:hover {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .pay-tag {
+  background: #000000;
+  color: #FFFFFF;
+  border: 1.5px solid #FFFFFF;
+}
+
+/* Badges, stepper y toast */
+html.high-contrast .badge-navy,
+html.high-contrast .badge-success,
+html.high-contrast .badge-warning,
+html.high-contrast .badge-danger {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .step.active {
+  background: #FFFFFF;
+  color: #000000;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .step.done {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .toast {
+  background: #000000;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+html.high-contrast .carousel-dot {
+  border-color: #FFFFFF;
+  background: #000000;
+}
+
+html.high-contrast .carousel-dot.active {
+  background: #FFFFFF;
+}
+
+html.high-contrast .btn:disabled,
+html.high-contrast .btn.is-loading,
+html.high-contrast .balance-box.is-refreshing .balance-amount {
+  opacity: 1;
+}

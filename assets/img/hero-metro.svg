@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#173A69"/>
+    </linearGradient>
+    <linearGradient id="trainBody" x1="120" y1="120" x2="540" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="yellowStripe" x1="100" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B800"/>
+      <stop offset="100%" stop-color="#FFD84D"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect width="640" height="420" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#heroClip)">
+    <rect width="640" height="420" rx="24" fill="url(#bgGrad)"/>
+    <!-- Subtle station arch & lights -->
+    <circle cx="520" cy="80" r="140" fill="#F5B800" fill-opacity="0.08"/>
+    <circle cx="110" cy="360" r="120" fill="#38BDF8" fill-opacity="0.08"/>
+    <rect x="60" y="48" width="140" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+    <rect x="240" y="48" width="140" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+    <rect x="420" y="48" width="140" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.2"/>
+
+    <!-- Station Sign (ampliado para alojar holgadamente LÍNEA 2 · METRO DE LIMA) -->
+    <rect x="40" y="76" width="246" height="36" rx="18" fill="#F5B800"/>
+    <circle cx="62" cy="94" r="9" fill="#0B1F3A"/>
+    <text x="62" y="98" text-anchor="middle" fill="#F5B800" font-family="Arial, sans-serif" font-size="11" font-weight="bold">2</text>
+    <text x="80" y="98.5" fill="#0B1F3A" font-family="Arial, sans-serif" font-size="12" font-weight="bold">LÍNEA 2 · METRO DE LIMA</text>
+
+    <!-- Track & Platform -->
+    <rect x="0" y="310" width="640" height="110" fill="#0F294A"/>
+    <rect x="0" y="310" width="640" height="8" fill="#F5B800"/>
+    <line x1="20" y1="348" x2="620" y2="348" stroke="#334155" stroke-width="3" stroke-dasharray="18 12"/>
+
+    <!-- Modern Automated Train -->
+    <path d="M120 155 C120 132 142 120 175 120 H570 C586 120 598 132 598 148 V292 C598 302 590 310 580 310 H102 C82 310 74 294 82 272 L120 155Z" fill="url(#trainBody)"/>
+    <!-- Yellow Línea 2 accent stripe -->
+    <path d="M88 256 H598 V278 H81 L88 256Z" fill="url(#yellowStripe)"/>
+    <rect x="81" y="278" width="517" height="10" fill="#0B1F3A"/>
+
+    <!-- Windshield & Windows -->
+    <path d="M128 158 C132 146 144 138 162 138 H212 V226 H102 L128 158Z" fill="#0B1F3A"/>
+    <path d="M136 164 C139 156 148 150 160 150 H198 V212 H118 L136 164Z" fill="#1E3A5F"/>
+    <rect x="234" y="144" width="76" height="82" rx="10" fill="#0F294A"/>
+    <rect x="326" y="144" width="76" height="82" rx="10" fill="#0F294A"/>
+    <rect x="418" y="144" width="76" height="82" rx="10" fill="#0F294A"/>
+    <rect x="510" y="144" width="68" height="82" rx="10" fill="#0F294A"/>
+    <!-- Door lines -->
+    <line x1="272" y1="144" x2="272" y2="296" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="456" y1="144" x2="456" y2="296" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Headlights -->
+    <rect x="92" y="240" width="24" height="10" rx="5" fill="#FEF08A"/>
+    <circle cx="96" cy="245" r="14" fill="#FEF08A" fill-opacity="0.25"/>
+
+    <!-- Floating Contactless Card & Payment Badge -->
+    <g transform="translate(46, 178)">
+      <rect width="176" height="108" rx="14" fill="#10B981" fill-opacity="0.18"/>
+      <rect x="6" y="6" width="164" height="96" rx="12" fill="#0B1F3A" stroke="#F5B800" stroke-width="2"/>
+      <rect x="20" y="24" width="28" height="20" rx="4" fill="#F5B800"/>
+      <text x="20" y="70" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="bold">METRORECARGA</text>
+      <text x="20" y="86" fill="#94A3B8" font-family="monospace" font-size="10">•••• •••• 4821</text>
+      <!-- Contactless wave -->
+      <path d="M138 30 C144 35 144 43 138 48" stroke="#F5B800" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M145 25 C154 33 154 45 145 53" stroke="#F5B800" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+/* =========================================================
+   Grillas, contenedores flex y clases utilitarias
+   ========================================================= */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.gap-sm {
+  gap: 0.8rem;
+}
+
+.grid-stack {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.grid-stack-sm {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.flex-between-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.flex-row-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.flex-1-min {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+/* Visibilidad */
+.hidden {
+  display: none !important;
+}
+
+/* Espaciado */
+.m-0 { margin: 0; }
+.my-xs { margin-top: 0.25rem; margin-bottom: 0.25rem; }
+.mt-xs { margin-top: 0.25rem; }
+.mt-sm { margin-top: 0.35rem; }
+.mt-md { margin-top: 1rem; }
+.mt-lg { margin-top: 1.25rem; }
+.mb-xs { margin-bottom: 0.3rem; }
+.mb-sm { margin-bottom: 0.6rem; }
+.mb-md { margin-bottom: 1rem; }
+.mb-lg { margin-bottom: 1.15rem; }
+
+/* Alineación, tipografía y estado */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-xs { font-size: 0.82rem; }
+.text-sm { font-size: 0.84rem; }
+.text-md { font-size: 0.9rem; }
+.text-lg { font-size: 1.12rem; }
+.text-xl { font-size: 1.55rem; font-weight: 800; }
+.text-2xl { font-size: 2rem; font-weight: 800; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+.link-underline { text-decoration: underline; }
+.opacity-soft { opacity: 0.9; }
+.text-success { color: var(--success); }
+.text-muted-color { color: var(--text-muted); }
+
+.kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.kicker-light {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}

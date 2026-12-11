@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicia sesión | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="login">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="consultar-saldo.html">Consultar saldo</a></li>
+          <li><a href="invitado-datos.html">Recarga rápida</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="login-split">
+      <section class="card login-info-panel" aria-label="Información y accesos públicos de la Línea 2">
+        <div>
+          <div class="eyebrow">Línea 2 · Lima, Perú</div>
+          <h1 class="hero-title">Tu tarjeta, lista para viajar</h1>
+          <p class="muted">Agrega tus tarjetas, consulta tu saldo antes de salir y recarga con Yape, Plin o tarjeta bancaria sin hacer colas.</p>
+        </div>
+
+        <div class="login-hero-visual">
+          <img src="assets/img/hero-metro.svg" alt="Tren de la Línea 2 del Metro de Lima con tarjeta MetroRecarga">
+        </div>
+
+        <div class="login-public-actions">
+          <a href="invitado-datos.html" class="btn btn-accent">Recarga rápida sin registro</a>
+          <a href="consultar-saldo.html" class="btn btn-outline">Consultar saldo sin iniciar sesión</a>
+        </div>
+      </section>
+
+      <section class="card login-form-panel" aria-label="Formulario de inicio de sesión">
+        <div class="eyebrow">Acceso a tu cuenta</div>
+        <h2 class="mb-xs">Inicia sesión</h2>
+        <p class="muted mb-md">Recarga tus tarjetas y sigue tu viaje.</p>
+
+        <form id="login-form" novalidate>
+          <div id="login-error" class="alert alert-danger hidden" role="alert"></div>
+          <div class="form-group">
+            <label for="login-email">Correo electrónico</label>
+            <input id="login-email" type="email" class="form-control" placeholder="nombre@correo.com" value="andrea@correo.com" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="login-pass">Contraseña</label>
+            <input id="login-pass" type="password" class="form-control" placeholder="Ingresa tu contraseña" value="demo1234" autocomplete="current-password" required>
+            <div class="text-right mt-sm">
+              <button id="btn-forgot-pass" type="button" class="btn-link-inline muted font-semibold">¿Olvidaste tu contraseña?</button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Iniciar sesión</button>
+        </form>
+
+        <div class="text-center mt-md muted">
+          ¿Aún no tienes cuenta? <button id="btn-open-register" type="button" class="btn-link-inline font-bold link-underline">Crear cuenta</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal: Crear cuenta -->
+  <div id="register-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="register-modal-title">
+    <div class="modal-card">
+      <div class="eyebrow">Nuevo usuario · Línea 2</div>
+      <h2 id="register-modal-title" class="mb-xs">Crear cuenta</h2>
+      <p class="muted mb-md">Regístrate para guardar hasta 5 tarjetas familiares, configurar alertas y revisar tus comprobantes.</p>
+
+      <form id="register-form" novalidate>
+        <div id="register-error" class="alert alert-danger hidden" role="alert"></div>
+        <div class="form-group">
+          <label for="reg-name">Nombre completo</label>
+          <input id="reg-name" type="text" maxlength="60" class="form-control" placeholder="Ej. Andrea Torres" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">Correo electrónico</label>
+          <input id="reg-email" type="email" class="form-control" placeholder="nombre@correo.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-pass">Contraseña</label>
+          <input id="reg-pass" type="password" minlength="6" class="form-control" placeholder="Mínimo 6 caracteres" autocomplete="new-password" required>
+          <p class="helper-text">Usa al menos 6 caracteres para proteger tu cuenta.</p>
+        </div>
+        <div class="btn-stack mt-md">
+          <button type="submit" class="btn btn-primary btn-block">Crear cuenta e iniciar sesión</button>
+          <button id="btn-cancel-register" type="button" class="btn btn-outline btn-block">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Recuperar contraseña -->
+  <div id="forgot-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="forgot-modal-title">
+    <div class="modal-card">
+      <div class="eyebrow">Soporte de acceso</div>
+      <h2 id="forgot-modal-title" class="mb-xs">Recuperar contraseña</h2>
+      <p class="muted mb-md">Ingresa el correo registrado en tu cuenta y te enviaremos un enlace de restablecimiento.</p>
+
+      <form id="forgot-form" novalidate>
+        <div id="forgot-error" class="alert alert-danger hidden" role="alert"></div>
+        <div class="form-group">
+          <label for="forgot-email">Correo electrónico</label>
+          <input id="forgot-email" type="email" class="form-control" placeholder="nombre@correo.com" autocomplete="email" required>
+        </div>
+        <div class="btn-stack mt-md">
+          <button type="submit" class="btn btn-primary btn-block">Enviar enlace de recuperación</button>
+          <button id="btn-cancel-forgot" type="button" class="btn btn-outline btn-block">Cancelar</button>
+        </div>
+      </form>
+
+      <div id="forgot-success-view" class="hidden">
+        <div class="alert alert-success" role="status">
+          <strong>Enlace enviado correctamente</strong>
+          <p class="mt-xs">Hemos enviado instrucciones para restablecer tu contraseña a <strong id="forgot-sent-email"></strong>. Revisa tu bandeja de entrada o carpeta de spam.</p>
+        </div>
+        <div class="btn-stack mt-md">
+          <button id="btn-done-forgot" type="button" class="btn btn-primary btn-block">Volver a iniciar sesión</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/auth.js"></script>
+</body>
+</html>

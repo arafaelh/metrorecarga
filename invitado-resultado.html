@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Recarga exitosa! | MetroRecarga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="guest-result">
+  <div class="a11y-bar" role="region" aria-label="Accesibilidad">
+    <div class="a11y-bar-inner">
+      <div class="a11y-badge">
+        <span class="a11y-dot" aria-hidden="true"></span>
+        <span>Línea 2 · Lima, Perú</span>
+      </div>
+      <button id="open-a11y-modal" class="btn-a11y-trigger" type="button">Aa Accesibilidad</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-metrorecarga.svg" alt="MetroRecarga">
+        <span>MetroRecarga <small>LÍNEA 2 · METRO DE LIMA</small></span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menú</button>
+      <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="">Iniciar sesión</a></li>
+          <li><a href="consultar-saldo.html" class="">Consultar saldo</a></li>
+          <li><a href="invitado-datos.html" class="active">Recarga rápida</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow-container">
+      <div class="page-header">
+        <div class="eyebrow">Paso 3 de 3 · Resultado</div>
+        <h1>¡Recarga exitosa!</h1>
+        <p class="muted">No necesitas crear una cuenta.</p>
+      </div>
+
+      <div class="stepper">
+        <div class="step done">✓ 1 Datos</div>
+        <div class="step done">✓ 2 Pago</div>
+        <div class="step active">3 Resultado</div>
+      </div>
+
+      <section class="card">
+        <div class="balance-box text-center mb-md">
+          <div class="kicker-light">PAGO Y RECARGA COMPLETADOS</div>
+          <div class="balance-amount" id="inv3-amt">S/ 25.00</div>
+          <div id="inv3-card">Tarjeta · •••• 4821</div>
+          <div class="text-md mt-xs">Saldo disponible: <strong id="inv3-new">S/ 37.50</strong></div>
+        </div>
+
+        <div class="receipt-box mb-md">
+          <div class="receipt-row"><span>Código</span><strong id="inv3-code">REC-INV-0004821</strong></div>
+          <div class="receipt-row"><span>Fecha y método</span><strong id="inv3-meta">—</strong></div>
+          <div class="receipt-row"><span>Saldo anterior</span><strong id="inv3-prev">S/ 12.50</strong></div>
+          <div class="receipt-row"><span>Recarga</span><strong id="inv3-rec">S/ 25.00</strong></div>
+        </div>
+
+        <p class="muted mb-lg">Comprobante enviado automáticamente a <strong id="inv3-email">andrea@correo.com</strong>.</p>
+
+        <div class="btn-stack no-print">
+          <button id="btn-inv3-img" type="button" class="btn btn-outline btn-block">Descargar comprobante como imagen</button>
+          <button id="btn-inv3-pdf" type="button" class="btn btn-primary btn-block">Descargar comprobante PDF</button>
+          <a href="index.html" class="btn btn-outline btn-block">Volver al inicio</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>MetroRecarga</strong> · Recarga virtual para la Línea 2 del Metro de Lima y Callao.</div>
+      <div>Lima y Callao, Perú · Soporte en línea</div>
+    </div>
+  </footer>
+
+  <script src="js/core/constants.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/core/formatters.js"></script>
+  <script src="js/domain/cards.js"></script>
+  <script src="js/domain/transactions.js"></script>
+  <script src="js/domain/subscriptions.js"></script>
+  <script src="js/ui/toast.js"></script>
+  <script src="js/ui/nav.js"></script>
+  <script src="js/ui/accessibility.js"></script>
+  <script src="js/ui/controls.js"></script>
+  <script src="js/ui/receipt-canvas.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages/guest.js"></script>
+</body>
+</html>
